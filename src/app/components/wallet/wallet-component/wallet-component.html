@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="card">
+    <div class="wallet-info">
+      <button class="connect-btn" (click)="connect()">Connect Wallet</button>
+    </div>
+    <p>Account: {{ account }}</p>
+    <hr />
+    <input [(ngModel)]="newName" placeholder="Enter name" />
+    <div class="btn-group">
+      <button (click)="setName()">Set Name</button>
+      <button (click)="getName()">Get Name</button>
+    </div>
+    <p>Stored Name: {{ name }}</p>
+  </div>
+</div>

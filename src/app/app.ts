@@ -1,9 +1,13 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-
+import { WalletComponent } from './components/wallet/wallet-component/wallet-component';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: 
+  [
+    // RouterOutlet,
+   WalletComponent
+  ],
+  standalone:true,
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
